@@ -772,8 +772,8 @@
   ],
   "last_telegram_update_id": 673453993,
   "is_paused": false,
-  "last_check_at": "2026-11-30T12:52:09.741187+00:00",
-  "last_check_result": "новых поступлений: 1",
+  "last_check_at": "2026-11-30T13:22:54.902400+00:00",
+  "last_check_result": "новых поступлений: 0",
   "recipients": [],
   "manager_routing": {
     "11527566": 1790457718,
