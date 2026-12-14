@@ -820,8 +820,8 @@
   ],
   "last_telegram_update_id": 673453994,
   "is_paused": false,
-  "last_check_at": "2026-12-14T13:52:37.374820+00:00",
-  "last_check_result": "новых поступлений: 0",
+  "last_check_at": "2026-12-14T21:54:42.970198+00:00",
+  "last_check_result": "окно банка ждёт тебя (скрин отправлен)",
   "recipients": [],
   "manager_routing": {
     "11527566": 1790457718,
@@ -834,6 +834,7 @@
   ],
   "seen_bank_notices": [
     "233cfb2624005bcd",
+    "29a3e351a1c98461",
     "3a4b48be108f3243",
     "3dbcdbee140789fa",
     "5c93b53c268013b4",
